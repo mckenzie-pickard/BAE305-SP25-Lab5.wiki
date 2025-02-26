@@ -72,6 +72,8 @@ b. In your lab report, list a few examples of real-world examples that can be de
 
 c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?
 * 0-1023
+* The sm is the delay, when it's high it'll have a longer delay. When low, it will have a littler delay.
+
 
 ## Part 3 – Controlling an LED with a photoresistor
 
