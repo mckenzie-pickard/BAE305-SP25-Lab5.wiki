@@ -113,6 +113,12 @@ c. What happens to the Serial Monitor Refresh rate as you move the potentiometer
 
 ## Part 3 – Controlling an LED with a photoresistor
 
+2. 224-1023
+* 224 was with our hands covering it while the 1023 was through our hands.
+
+4. Discussion Question:
+a. Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?
+* 
 
 
 
