@@ -163,7 +163,8 @@ a. Does the LED turn on immediately after blocking the light? What about when yo
 
 ## Part 4 – LED dimmer using PWM
 
-
+3. Discussion Question:
+Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer
 
 
 # Conclusion
