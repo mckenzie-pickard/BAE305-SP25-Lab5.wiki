@@ -16,6 +16,7 @@ Welcome to the BAE305-SP25-Lab5 wiki!
 # Discussion
 
 ## Part 1
+````
 /*
   Blink
 
@@ -53,7 +54,7 @@ void loop() {
   digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
   delay(14);                      // wait for a second
 }
-
+````
 4. 
 a. 
 b. 
@@ -64,6 +65,7 @@ b. Strob lights in a concert
 c. Discuss further 
 
 ## Part 2
+````
 /*
   AnalogReadSerial
 
@@ -100,7 +102,7 @@ void loop() {
   digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
   delay(analogRead(A0));                      // wait for a second
 }
-
+````
 Discussion Question
 a. What is the difference between an analog and a digital signal?
 
@@ -112,6 +114,7 @@ c. What happens to the Serial Monitor Refresh rate as you move the potentiometer
 
 
 ## Part 3 – Controlling an LED with a photoresistor
+````
 /*
   AnalogReadSerial
 
@@ -153,7 +156,7 @@ else{
 }
  
 }
-
+````
 2. 224-1023
 * 224 was with our hands covering it while the 1023 was through our hands.
 
@@ -162,6 +165,7 @@ a. Does the LED turn on immediately after blocking the light? What about when yo
 * its pretty spot on when theres a drastic drop in light
 
 ## Part 4 – LED dimmer using PWM
+````
 /*
   AnalogReadSerial
 
@@ -200,7 +204,7 @@ void loop() {
   int mappedValue = map(sensorValue, 0, 1023, 0, 255);
   analogWrite(2,mappedValue);
 }
-
+````
 
 3. Discussion Question:
 Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer
