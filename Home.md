@@ -118,7 +118,10 @@ c. What happens to the Serial Monitor Refresh rate as you move the potentiometer
 
 4. Discussion Question:
 a. Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?
-* 
+* its pretty spot on when theres a drastic drop in light
+
+## Part 4 – LED dimmer using PWM
+
 
 
 
