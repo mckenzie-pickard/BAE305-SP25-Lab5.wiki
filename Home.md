@@ -65,7 +65,15 @@ c. Discuss further
 
 ## Part 2
 
+Discussion Question
+a. What is the difference between an analog and a digital signal?
 
+b. In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal?
+
+c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?
+* 0-1023
+
+## Part 3 – Controlling an LED with a photoresistor
 
 
 
