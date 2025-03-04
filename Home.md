@@ -31,7 +31,9 @@ Welcome to the BAE305-SP25-Lab5 wiki!
 
 # Discussion
 
-## Part 1
+## Part 1-Blinking an LED
+
+Code 1
 ````
 /*
   Blink
@@ -71,16 +73,18 @@ void loop() {
   delay(14);                      // wait for a second
 }
 ````
-4. 
-a. 
-b. 
+4. (a) What does this program do? (b) What are the major sections of the computer program and what does each section do?
+* (a) 
+* (b) 
 
-6. 
-a. Delay(14) for both 
-b. Strob lights in a concert
-c. Discuss further 
+6. (a) What is the value of your delay now? (b) What field may this “persistence of vision” play a greater role in?  (c) Discuss this further in your lab report.
+* (a) Delay(14) for both 
+* (b) Strob lights in a concert
+* (c) Discuss further 
 
-## Part 2
+## Part 2-Controlling an LED with a potentiometer
+
+Code 2
 ````
 /*
   AnalogReadSerial
@@ -130,6 +134,8 @@ c. What happens to the Serial Monitor Refresh rate as you move the potentiometer
 
 
 ## Part 3 – Controlling an LED with a photoresistor
+
+Code 3
 ````
 /*
   AnalogReadSerial
@@ -181,6 +187,8 @@ a. Does the LED turn on immediately after blocking the light? What about when yo
 * its pretty spot on when theres a drastic drop in light
 
 ## Part 4 – LED dimmer using PWM
+
+Code 4
 ````
 /*
   AnalogReadSerial
