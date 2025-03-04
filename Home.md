@@ -1,11 +1,27 @@
 Welcome to the BAE305-SP25-Lab5 wiki!
 # Lab 5: Microcontrollers
 * By: Philip Caldbeck and McKenzie Pickard
+
 # Summary
+
 ## Material
+* 330 Ω resistor
+* SparkFun Inventor's Kit:
+   * RedBoard
+   * Photoresistor
+   * LED
+   * 10 kΩ Potentiometer
+   * Momentary Button
+   * 10 kΩ Resistor
+
 # Assembly Procedure
+
 ## Test Equipment
+* Oscilloscope
+* Computer Running Arduino IDE
+
 ## Test Procedures
+
 # Results
 
 | Resistor Type | Assumed Value | Measured Value|
