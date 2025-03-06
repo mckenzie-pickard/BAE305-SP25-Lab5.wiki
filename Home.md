@@ -265,8 +265,10 @@ void loop() {
 4. What does this program do? What are the major sections of the computer program and what does each section do?
 This program turns an LED on and off repeatedly, making it blink at a specified delay that the user can adjust by changing the delay value manually.
 The major sections of this code are comprised of the following:
+
 **Comment Block:** This section introduces the user to the purpose of the code, provides the credits for the contributors and authors of the code, 
         and a reference link to the original tutorial.
+
 **Setup Function (void setup()):** This section of code runs once when the Arduino board has been powered on or an updated code is downloaded and the board resets. Inside this part the code contains:
 
 ````pinMode(LED_BUILTIN, OUTPUT);````
