@@ -277,16 +277,18 @@ void loop() {
    * Loop Function (void loop()): This function runs continously, hence the name "loop". Within the loop, the following steps run:
 
        * Turn ON the LED:
-````digitalWrite(LED_BUILTIN, HIGH);````
+
+```` digitalWrite(LED_BUILTIN, HIGH); ````
        * This sends a "high" signal to the LED, which turns it on.
        * Wait for 14 milliseconds:
-````delay(14)````
+
+```` delay(14) ````
 
        * Turns OFF the LED:
 
 ````digitalWrite(LED_BUILTIN, LOW);````
 
-       * This sends a "low signal to the LED, turning it off.
+   * This sends a "low" signal to the LED, turning it off.
 
    * The program then delays for another 14 milliseconds before repeating the loop.
 
