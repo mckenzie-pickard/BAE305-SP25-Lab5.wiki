@@ -50,14 +50,12 @@ Throughout the lab, we programmed an LED to blink, adjusted its brightness with 
 
 # Results
 
+Table 1: Measured values
 | Resistor Type | Assumed Value | Measured Value|
 |:--:|:--:|:--:|
 |LED | 350 | 348.6 |
 | Orange, Orange, Brown, Gold | 330 | 328.2 |
 
-# Discussion
-
-## Part 1-Blinking an LED
 
 Code 1
 ````
@@ -99,16 +97,6 @@ void loop() {
   delay(14);                      // wait for a second
 }
 ````
-4. (a) What does this program do? (b) What are the major sections of the computer program and what does each section do?
-* (a) 
-* (b) 
-
-6. (a) What is the value of your delay now? (b) What field may this “persistence of vision” play a greater role in?  (c) Discuss this further in your lab report.
-* (a) Delay(14) for both 
-* (b) Strob lights in a concert
-* (c) Discuss further 
-
-## Part 2-Controlling an LED with a potentiometer
 
 Code 2
 ````
@@ -149,17 +137,6 @@ void loop() {
   delay(analogRead(A0));                      // wait for a second
 }
 ````
-Discussion Question
-a. What is the difference between an analog and a digital signal?
-
-b. In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal?
-
-c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?
-* 0-1023
-* The sm is the delay, when it's high it'll have a longer delay. When low, it will have a littler delay.
-
-
-## Part 3 – Controlling an LED with a photoresistor
 
 Code 3
 ````
@@ -205,14 +182,6 @@ else{
  
 }
 ````
-2. 224-1023
-* 224 was with our hands covering it while the 1023 was through our hands.
-
-4. Discussion Question:
-a. Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?
-* its pretty spot on when theres a drastic drop in light
-
-## Part 4 – LED dimmer using PWM
 
 Code 4
 ````
@@ -255,6 +224,42 @@ void loop() {
   analogWrite(2,mappedValue);
 }
 ````
+
+# Discussion
+
+## Part 1-Blinking an LED
+
+4. (a) What does this program do? (b) What are the major sections of the computer program and what does each section do?
+* (a) 
+* (b) 
+
+6. (a) What is the value of your delay now? (b) What field may this “persistence of vision” play a greater role in?  (c) Discuss this further in your lab report.
+* (a) Delay(14) for both 
+* (b) Strob lights in a concert
+* (c) Discuss further 
+
+## Part 2-Controlling an LED with a potentiometer
+
+Discussion Question
+a. What is the difference between an analog and a digital signal?
+
+b. In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal?
+
+c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?
+* 0-1023
+* The sm is the delay, when it's high it'll have a longer delay. When low, it will have a littler delay.
+
+
+## Part 3 – Controlling an LED with a photoresistor
+
+2. 224-1023
+* 224 was with our hands covering it while the 1023 was through our hands.
+
+4. Discussion Question:
+a. Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?
+* its pretty spot on when theres a drastic drop in light
+
+## Part 4 – LED dimmer using PWM
 
 3. Discussion Question:
 Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer
