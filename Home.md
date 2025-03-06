@@ -321,8 +321,10 @@ No, the response by the system is not immediate but is very close to immediate. 
 3. Discussion Question:
 Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer
 
-When the serial monitor shows an increasing value of the potentiometer, the oscilloscope begins to approximate and eventually reach 5V. See Figure X:
+When the serial monitor shows an increasing value of the potentiometer, the oscilloscope begins to approximate and eventually reach 5V. See Figure 5:
 
-Conversely, when the serial monitor shows a decreasing value of the potentiometer, the oscilloscope begins to approximate and eventually reach 0V. See Figure Y:
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab5/blob/main/IMG_2783.jpg" width="350" height="500">
+
+Conversely, when the serial monitor shows a decreasing value of the potentiometer, the oscilloscope begins to approximate and eventually reach 0V. See Figure 6:
 
 # Conclusion
