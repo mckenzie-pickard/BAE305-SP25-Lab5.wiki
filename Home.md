@@ -264,27 +264,27 @@ void loop() {
 
 4. What does this program do? What are the major sections of the computer program and what does each section do?
 * This program turns an LED on and off repeatedly, making it blink at a specified delay that the user can adjust by changing the delay value manually.
-* (b) The major sections of this code are comprised of the following:
-   * Comment Block: This section introduces the user to the purpose of the code, provides the credits for the contributors and authors of the code, 
+* The major sections of this code are comprised of the following:
+   * **Comment Block:** This section introduces the user to the purpose of the code, provides the credits for the contributors and authors of the code, 
         and a reference link to the original tutorial.
-   * Setup Function (void setup()): This section of code runs once when the Arduino board has been powered on or an updated code is downloaded and the 
+   * **Setup Function (void setup()):** This section of code runs once when the Arduino board has been powered on or an updated code is downloaded and the 
         board resets. Inside this part the code contains:
 
 ````pinMode(LED_BUILTIN, OUTPUT);````
 
-       * This configures the LED as an output, which allows it to be controlled.
+   * This configures the LED as an output, which allows it to be controlled.
 
-   * Loop Function (void loop()): This function runs continously, hence the name "loop". Within the loop, the following steps run:
+   * **Loop Function (void loop()):** This function runs continously, hence the name "loop". Within the loop, the following steps run:
 
-       * Turn ON the LED:
+   * Turn ON the LED:
 
 ```` digitalWrite(LED_BUILTIN, HIGH); ````
-       * This sends a "high" signal to the LED, which turns it on.
-       * Wait for 14 milliseconds:
+   * This sends a "high" signal to the LED, which turns it on.
+   * Wait for 14 milliseconds:
 
 ```` delay(14) ````
 
-       * Turns OFF the LED:
+   * Turns OFF the LED:
 
 ````digitalWrite(LED_BUILTIN, LOW);````
 
