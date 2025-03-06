@@ -21,6 +21,11 @@ Throughout the lab, we programmed an LED to blink, adjusted its brightness with 
 # Assembly Procedure
 
 ### Part 1 – Blinking an LED
+
+Figure 1
+
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab5/blob/main/IMG_3601.jpg?raw=true" width="350" height="500">
+
 * Download the Arduino IDE software to program, compile, and upload your code ([Arduino Software](https://www.arduino.cc/en/software)).
 * If you haven’t already, assemble your RedBoard and breadboard onto the SparkFun Base. Then, connect the RedBoard to the computer and start the Arduino IDE.
 * Select the Arduino UNO board (Tools > Board > Arduino Uno) and the correct COM port (Tools > Port > COM?). Open the Blink program (File > Examples > Basics > Blink) and upload it to the Arduino (Code 1).
