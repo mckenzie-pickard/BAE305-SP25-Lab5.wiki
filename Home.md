@@ -262,8 +262,10 @@ void loop() {
 
 ## Part 1-Blinking an LED
 
-4. What does this program do? What are the major sections of the computer program and what does each section do?
+### **4. What does this program do? What are the major sections of the computer program and what does each section do?**
+
 This program turns an LED on and off repeatedly, making it blink at a specified delay that the user can adjust by changing the delay value manually.
+
 The major sections of this code are comprised of the following:
 
 **Comment Block:** This section introduces the user to the purpose of the code, provides the credits for the contributors and authors of the code, 
@@ -282,7 +284,7 @@ Turns OFF the LED:````digitalWrite(LED_BUILTIN, LOW);````This sends a "low" sign
 The program then delays for another 14 milliseconds before repeating the loop.
 
 
-6. (a) What is the value of your delay now? (b) What field may this “persistence of vision” play a greater role in?  (c) Discuss this further in your lab report.
+### What is the value of your delay now? What field may this “persistence of vision” play a greater role in? Discuss this further in your lab report.
 * (a) Delay(14) for both 
 * (b) Strob lights in a concert
 * (c) Discuss further 
