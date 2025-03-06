@@ -307,12 +307,11 @@ An analog signal is very effective at representing information such as temperatu
 The analog input from the potentiometer ranges from 0-1023. This value is directly related to the delay. When the value of this input is high, the delay increases, which causes the Serial Monitor to refresh more slowly. We can see this visually in the window as the values are printed slower and slower the higher the input is. Conversely, when the input from the potentiometer is low, the delay is reduced, which causes the Serial Monitor to refresh and read values much faster.
 
 ## Part 3 – Controlling an LED with a photoresistor
+**Try different objects to block the light on the photoresistor. What are the minimum and maximum analog values you can detect with this circuit?**
 
 By using various objects, we were able to achieve a range of 224 (by covering it completely with our hands) to 1023 (by beaming our phone flashlight directly on it), as seen on the serial monitor.
 
-4. Discussion Question:
-
-a. Does the LED turn on immediately after blocking the light? When you remove the object blocking the light, does the LED turn off immediately? Why?
+**Does the LED turn on immediately after blocking the light? When you remove the object blocking the light, does the LED turn off immediately? Why?**
 
 No, the response by the system is not immediate but is very close to immediate. There is a negligible delay between blocking the light and the LED turning on & allowing the light to pass and the LED turning off. While we can still see this delay with the naked eye, most of the delay depends on how quickly we can cover the sensor or allow light to pass. Also, there are limitations to our sensor and the Arduino Uno processing system speed itself. The LED, of course, does not have an immediate response, but the delay is very small.
 
