@@ -294,14 +294,15 @@ The program then delays for another 14 milliseconds before repeating the loop.
 ## Part 2-Controlling an LED with a potentiometer
 
 Discussion Question
-a. What is the difference between an analog and a digital signal?
+
+**a. What is the difference between an analog and a digital signal?**
 Analog and digital signals differ in how they can collect, interpret, and send data or information. An analog signal is a continuous signal that can take on any value within a range. A digital signal, however, is represented by discrete values. Digital is most commonly seen in the binary form of "0s" and "1s", which essentially act as a yes/no or on/off store of information. For this reason, analog signals are smoother and vary over time, while digital signals are abrupt. However, this abruptness makes the digital signal more resistant to noise in the data/information and more reliable for computers to use in processing.
 
-b. In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal?
+**b. In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal?**
 
 An analog signal is very effective at representing information such as temperature changes, sound waves, and values of light intensity. This is because the continuous and smooth nature of analog signals aligns well with the continuous and smooth nature of these natural phenomena. In fact, a lot of the phenomena in the real world can be best represented through the use of analog signals. On the other hand, digital signals convey information through only two states. These states, HIGH (in binary 1s) and LOW (in binary 0s), create an absolute or discrete way of interpreting information where the signal is either fully on or fully off. This works well in computers and digital clocks, where the system is steady and predictable, and there are no random or variable conditions (such as when measuring temperature, particle/contaminant flow in fluid mechanics, and animal migration phenomena).
 
-c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?
+**c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?**
 
 The analog input from the potentiometer ranges from 0-1023. This value is directly related to the delay. When the value of this input is high, the delay increases, which causes the Serial Monitor to refresh more slowly. We can see this visually in the window as the values are printed slower and slower the higher the input is. Conversely, when the input from the potentiometer is low, the delay is reduced, which causes the Serial Monitor to refresh and read values much faster.
 
