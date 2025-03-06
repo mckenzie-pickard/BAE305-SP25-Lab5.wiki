@@ -320,6 +320,7 @@ No, the response by the system is not immediate but is very close to immediate. 
 
 3. Discussion Question:
 Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer
-* when potentiometer increases, the scope stays at 5V. when potentiometer decreases (0), the scope is at 0 constantly. 
+
+When the serial monitor shows an increasing value of the potentiometer, the oscilloscope begins to approximate and eventually reach 5V. Conversely, when the serial monitor shows a decreasing value of the potentiometer, the oscilloscope begins to approximate and eventually reach 0V.
 
 # Conclusion
