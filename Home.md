@@ -51,6 +51,7 @@ Figure 3
 
 Figure 4
 
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab5/blob/main/IMG_3587.jpg?raw=true" width="350" height="500">
 
 * Using the same circuit from Figure 2, change the LED pin to one that is PWM-capable. A PWM-capable pin is in the digital section and has a “~” symbol next to the number (Figure 4).
 * Read the voltage from the potentiometer and map the voltage value from 0 to 1023 to a range of 0 to 255 using the function map(value, fromLow, fromHigh, toLow, toHigh). Write the mapped value to the LED pin using the function analogWrite(pin, mappedvalue) (Code 4).
