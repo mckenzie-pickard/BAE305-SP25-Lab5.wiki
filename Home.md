@@ -4,6 +4,10 @@ Welcome to the BAE305-SP25-Lab5 wiki!
 
 # Summary
 
+The main goal of this lab was to become familiar with microcontrollers by using an Arduino to control an LED. We explored fundamental concepts such as digital and analog signals, Pulse Width Modulation (PWM), and the functionality of input components like potentiometers and photoresistors.
+
+Throughout the lab, we programmed an LED to blink, adjusted its brightness with a potentiometer, controlled it using a photoresistor, and implemented PWM for smooth dimming. These exercises provided hands-on experience with programming microcontrollers in the Arduino IDE, working with sensors, and understanding signal modulation. Successfully completing these tasks demonstrated how microcontrollers process inputs and manage outputs efficiently.
+
 ## Material
 * 330 Ω resistor
 * SparkFun Inventor's Kit:
