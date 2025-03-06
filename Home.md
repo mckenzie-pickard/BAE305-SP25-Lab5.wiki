@@ -285,9 +285,11 @@ The program then delays for another 14 milliseconds before repeating the loop.
 
 
 ### What is the value of your delay now? What field may this “persistence of vision” play a greater role in? Discuss this further in your lab report.
-* (a) Delay(14) for both 
-* (b) Strob lights in a concert
-* (c) Discuss further 
+* (a) Our "eyecrometers" determined the delay for this phenomena to be approximately 14 milliseconds.
+
+* (b) This "persistence of vision" plays an important role in animation, LED screens, televisions, and even simple devices like automotive lighting. Anything that requires light or information to be displayed in a continous (or at least continous to the human eye) would use this system.
+
+* (c) Even though the LED turns off and on repeatedly, it appears to be continuously on. This demonstrates how human perception is limited by our temporal resolution (or essentially frames per second) at which we can perceive the world. A 14-millisecond delay is enough to make the LED appear continuously "ON" because our brain can not process the change in this information fast enough. This is incredibly important for making seamless transitions, especially in film making, visual media, and effective lighting and display systems.
 
 ## Part 2-Controlling an LED with a potentiometer
 
