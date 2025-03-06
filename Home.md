@@ -263,8 +263,31 @@ void loop() {
 ## Part 1-Blinking an LED
 
 4. (a) What does this program do? (b) What are the major sections of the computer program and what does each section do?
-* (a) 
-* (b) 
+* (a) This program turns an LED on and off repeatedly, making it blink at a specified delay that the user can adjust by changing the delay value manually.
+* (b) The major sections of this code are comprised of the following:
+** 1) Comment Block: This section introduces the user to the purpose of the code, provides the credits for the contributors and authors of the code, and a reference link to the original tutorial.
+** 2) Setup Function (void setup()): This section of code runs once when the Arduino board has been powered on or an updated code is downloaded and the board resets.
+Inside this part, the line:
+
+````pinMode(LED_BUILTIN, OUTPUT);````
+
+configures the LED as an output, which allows it to be controlled.
+** 3) Loop Function (void loop()): This function runs continously, hence the name "loop". Within the loop, the following steps run:
+
+Turn ON the LED:
+````digitalWrite(LED_BUILTIN, HIGH);````
+This sends a "high" signal to the LED, which turns it on.
+Wait for 14 milliseconds:
+delay(14)
+
+Turns OFF the LED:
+
+````digitalWrite(LED_BUILTIN, LOW);````
+
+This sends a "low signal to the LED, turning it off.
+
+The program then delays for another 14 milliseconds before repeating the loop.
+
 
 6. (a) What is the value of your delay now? (b) What field may this “persistence of vision” play a greater role in?  (c) Discuss this further in your lab report.
 * (a) Delay(14) for both 
