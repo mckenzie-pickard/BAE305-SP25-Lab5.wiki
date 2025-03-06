@@ -325,6 +325,7 @@ When the serial monitor shows an increasing value of the potentiometer, the osci
 <img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab5/blob/main/IMG_2783.jpg" width="350" height="500">
 
 Conversely, when the serial monitor shows a decreasing value of the potentiometer, the oscilloscope begins to approximate and eventually reach 0V. See Figure 6:
+
 <img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab5/blob/main/IMG_2786.jpg" width="350" height="500">
 
 # Conclusion
