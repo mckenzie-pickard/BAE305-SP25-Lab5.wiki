@@ -293,7 +293,7 @@ The program then delays for another 14 milliseconds before repeating the loop.
 
 ## Part 2-Controlling an LED with a potentiometer
 
-Discussion Question
+Discussion Questions:
 
 **a. What is the difference between an analog and a digital signal?**
 Analog and digital signals differ in how they can collect, interpret, and send data or information. An analog signal is a continuous signal that can take on any value within a range. A digital signal, however, is represented by discrete values. Digital is most commonly seen in the binary form of "0s" and "1s", which essentially act as a yes/no or on/off store of information. For this reason, analog signals are smoother and vary over time, while digital signals are abrupt. However, this abruptness makes the digital signal more resistant to noise in the data/information and more reliable for computers to use in processing.
@@ -308,12 +308,13 @@ The analog input from the potentiometer ranges from 0-1023. This value is direct
 
 ## Part 3 – Controlling an LED with a photoresistor
 
-2. 224-1023
-* 224 was with our hands covering it while the 1023 was through our hands.
+2. By using various objects, we were able to achieve a range of 224 (by covering it completely with our hands) and 1023 (by beaming our phone flashlight directly on it).
 
 4. Discussion Question:
-a. Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?
-* its pretty spot on when theres a drastic drop in light
+
+a. Does the LED turn on immediately after blocking the light? When you remove the object blocking the light, does the LED turn off immediately? Why?
+
+No, the response by the system is not immediate but is very close to immediate. There is a negligible delay between blocking the light and the LED turning on & allowing the light to pass and the LED turning off. While we can still see this delay with the naked eye, most of the delay depends on how quickly we can cover the sensor or allow light to pass. Also, there are limitations to our sensor and the Arduino Uno processing system speed itself. The LED, of course, does not have an immediate response, but the delay is very small.
 
 ## Part 4 – LED dimmer using PWM
 
