@@ -23,23 +23,23 @@ Throughout the lab, we programmed an LED to blink, adjusted its brightness with 
 ### Part 1 – Blinking an LED
 * Download the Arduino IDE software to program, compile, and upload your code ([Arduino Software](https://www.arduino.cc/en/software)).
 * If you haven’t already, assemble your RedBoard and breadboard onto the SparkFun Base. Then, connect the RedBoard to the computer and start the Arduino IDE.
-* Select the Arduino UNO board (Tools > Board > Arduino Uno) and the correct COM port (Tools > Port > COM?). Open the Blink program (File > Examples > Basics > Blink) and upload it to the Arduino.
+* Select the Arduino UNO board (Tools > Board > Arduino Uno) and the correct COM port (Tools > Port > COM?). Open the Blink program (File > Examples > Basics > Blink) and upload it to the Arduino (Code 1).
 * (Figure 1) Connect a 330 Ω resistor in series with an LED, then connect the circuit to pin 13 on the RedBoard. Attach a wire from the RedBoard to the 330 Ω resistor for 5V and connect the GRN pin to the end of the circuit.
 
 ### Part 2 – Controlling an LED with a Potentiometer
 * Open the sample program Analog Read Serial (Examples > Basics > AnalogReadSerial) and run it on the Arduino.
 * Using the previous circuit, connect the potentiometer to the board with a 5V wire and a Ground wire attached to either end. Connect the middle pin to pin A0 (Figure 2). Demonstrate that the program is running properly using the Serial Monitor (Tools > Serial Monitor). Before continuing, verify that the Baud Rate on the Serial Monitor is set to 9600bps.
-* Modify the code so that it controls the LED and sets the blinking time based on the value read from the potentiometer.
+* Modify the code so that it controls the LED and sets the blinking time based on the value read from the potentiometer (code 2).
 
 ### Part 3 – Controlling an LED with a Photoresistor
 * (Figure 3) Remove the potentiometer and replace it with a photoresistor in series with a 10 kΩ resistor. Connect the A0 pin between the photoresistor and the resistor. The 5V pin should be connected to the photoresistor, and the GRN pin should be connected to the end of the 10 kΩ resistor. The analog input should be connected to the node between the photoresistor and the resistor.
 * Use the same program from Part 2 as a guideline.
 * Use different objects to cover or partially block light from the photoresistor to observe changes in sensor readings.
-* Implement an if-else statement to turn on the LED only when the brightness sensed by the photoresistor is low. This mimics a nightlight—turning on in the dark and turning off in bright conditions.
+* Implement an if-else statement to turn on the LED only when the brightness sensed by the photoresistor is low. This mimics a nightlight—turning on in the dark and turning off in bright conditions (code 3).
 
 ### Part 4 – LED Dimmer Using PWM
-* Using the same circuit from Figure 2 (Part 2), change the LED pin to one that is PWM-capable. A PWM-capable pin is in the digital section and has a “~” symbol next to the number.
-* Read the voltage from the potentiometer and map the voltage value from 0 to 1023 to a range of 0 to 255 using the function map(value, fromLow, fromHigh, toLow, toHigh). Write the mapped value to the LED pin using the function analogWrite(pin, mappedvalue).
+* Using the same circuit from Figure 2, change the LED pin to one that is PWM-capable. A PWM-capable pin is in the digital section and has a “~” symbol next to the number (Figure 4).
+* Read the voltage from the potentiometer and map the voltage value from 0 to 1023 to a range of 0 to 255 using the function map(value, fromLow, fromHigh, toLow, toHigh). Write the mapped value to the LED pin using the function analogWrite(pin, mappedvalue) (Code 4).
 * For the discussion question in Part 4, connect the oscilloscope to the LED pin. Observe and record how the signal and LED brightness change when adjusting the potentiometer. Be sure to take a photo of the oscilloscope signal for your report.
 
 ## Test Equipment
@@ -47,6 +47,24 @@ Throughout the lab, we programmed an LED to blink, adjusted its brightness with 
 * Computer Running Arduino IDE
 
 ## Test Procedures
+
+* Before building the circuits, remember that the long end of the LED is positive and the short end is the negative end. 
+* If using the SparkFun Kit, make sure to screw in the RedBoard to the SparkFun Board. 
+### Part 1
+* To decrease the delay until the LED stops blinking, look at the delay (); function under the void loop.
+### Part 2
+* For the code, you will be adding in multiple lines for the potentiometer into the void loop function. 
+### Part 3
+* To measure the range of the analog values, you can use your hand to completely cover the sensor or use the flashlight function on a phone to find the maximum value.
+* The If else statement for the code syntaxis: 
+````
+if(logic statement){
+//run if true
+}
+else{
+//run if false
+}
+````
 
 # Results
 
