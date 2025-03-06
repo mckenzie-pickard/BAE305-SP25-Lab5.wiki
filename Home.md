@@ -308,7 +308,7 @@ The analog input from the potentiometer ranges from 0-1023. This value is direct
 
 ## Part 3 – Controlling an LED with a photoresistor
 
-2. By using various objects, we were able to achieve a range of 224 (by covering it completely with our hands) and 1023 (by beaming our phone flashlight directly on it).
+By using various objects, we were able to achieve a range of 224 (by covering it completely with our hands) to 1023 (by beaming our phone flashlight directly on it), as seen on the serial monitor.
 
 4. Discussion Question:
 
@@ -321,6 +321,8 @@ No, the response by the system is not immediate but is very close to immediate. 
 3. Discussion Question:
 Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer
 
-When the serial monitor shows an increasing value of the potentiometer, the oscilloscope begins to approximate and eventually reach 5V. Conversely, when the serial monitor shows a decreasing value of the potentiometer, the oscilloscope begins to approximate and eventually reach 0V.
+When the serial monitor shows an increasing value of the potentiometer, the oscilloscope begins to approximate and eventually reach 5V. See Figure X:
+
+Conversely, when the serial monitor shows a decreasing value of the potentiometer, the oscilloscope begins to approximate and eventually reach 0V. See Figure Y:
 
 # Conclusion
