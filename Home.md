@@ -37,12 +37,21 @@ Figure 1
 * Modify the code so that it controls the LED and sets the blinking time based on the value read from the potentiometer (code 2).
 
 ### Part 3 – Controlling an LED with a Photoresistor
+
+Figure 3
+
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab5/blob/main/IMG_3586.jpg?raw=true" width="350" height="500">
+
 * (Figure 3) Remove the potentiometer and replace it with a photoresistor in series with a 10 kΩ resistor. Connect the A0 pin between the photoresistor and the resistor. The 5V pin should be connected to the photoresistor, and the GRN pin should be connected to the end of the 10 kΩ resistor. The analog input should be connected to the node between the photoresistor and the resistor.
 * Use the same program from Part 2 as a guideline.
 * Use different objects to cover or partially block light from the photoresistor to observe changes in sensor readings.
 * Implement an if-else statement to turn on the LED only when the brightness sensed by the photoresistor is low. This mimics a nightlight—turning on in the dark and turning off in bright conditions (code 3).
 
 ### Part 4 – LED Dimmer Using PWM
+
+Figure 4
+
+
 * Using the same circuit from Figure 2, change the LED pin to one that is PWM-capable. A PWM-capable pin is in the digital section and has a “~” symbol next to the number (Figure 4).
 * Read the voltage from the potentiometer and map the voltage value from 0 to 1023 to a range of 0 to 255 using the function map(value, fromLow, fromHigh, toLow, toHigh). Write the mapped value to the LED pin using the function analogWrite(pin, mappedvalue) (Code 4).
 * For the discussion question in Part 4, connect the oscilloscope to the LED pin. Observe and record how the signal and LED brightness change when adjusting the potentiometer. Be sure to take a photo of the oscilloscope signal for your report.
